@@ -6,14 +6,13 @@ I'm teaching myself to write PyTorch properly, learning C++, and have an [open P
 
 Continuing to build cool ideas I have.
 
-
 Experimenting with new concepts I'm learning in my MSc (ML Systems, NLP, RL, Robotics)
 
 ## Try something
 
-- **[nanogpt-pob.dev](https://www.nanogpt-pob.dev/)**: drag a scrubber along a GPT-2 reproduction and watch it cross a target that was written down before the run
-- **[pob-rag-chat.xyz](https://pob-rag-chat.xyz/)**: ask a question, then follow the answer back through retrieval, cost and latency
-- **[strideiq-lemon.vercel.app](https://strideiq-lemon.vercel.app)**: a year of sample training data, analysed in your browser; no account, no key, nothing to install
+- **[NanoGPT from Scratch](https://www.nanogpt-pob.dev/)**: drag a scrubber along a GPT-2 reproduction and watch it cross a target that was written down before the run (Started with the karpathy demo, built on it)
+- **[RAG Demo](https://pob-rag-chat.xyz/)**: ask a question, then follow the answer back through retrieval, cost and latency. (prod quality and tested RAG demo)
+- **[StrideIQ Demo](https://strideiq-lemon.vercel.app)**: a year of sample training data, analysed in your browser; no account, no key, nothing to install. Built because I wanted persistent guidance and storage of my running data analysis, rather than just plugging into claude (I use this)
 
 I built StrideIQ because I wanted to know why my training had gone backwards. It told me. That's roughly the pattern for everything here.
 
