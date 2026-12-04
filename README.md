@@ -4,6 +4,11 @@ Spent three years at yieldHUB, (a semiconductor test analytics company). I was h
 
 I'm teaching myself to write PyTorch properly, learning C++, and have an [open PR to vLLM](https://github.com/vllm-project/vllm/pull/69054) adding a `--enable-tool-json-retry` CLI flag.
 
+Continuing to build cool ideas I have.
+
+
+Experimenting with new concepts I'm learning in my MSc (ML Systems, NLP, RL, Robotics)
+
 ## Try something
 
 - **[nanogpt-pob.dev](https://www.nanogpt-pob.dev/)**: drag a scrubber along a GPT-2 reproduction and watch it cross a target that was written down before the run
