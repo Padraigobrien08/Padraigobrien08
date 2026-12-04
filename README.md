@@ -23,6 +23,7 @@ I started in data science, but found myself increasingly interested in what happ
 
 - Doing an **MSc in Artificial Intelligence at the University of Edinburgh**
 - Working mostly in Python / TypeScript — FastAPI, Next.js, Postgres/pgvector, PyTorch
+- Contributing upstream: an [open PR to vLLM](https://github.com/vllm-project/vllm/pull/69054) replacing an environment variable with a proper `--enable-tool-json-retry` CLI flag
 
 ## Try something
 
@@ -34,6 +35,6 @@ I built StrideIQ because I wanted to know why my training had gone backwards. It
 
 ---
 
-<p align="center"><strong>Looking for AI / ML engineering roles.</strong><br>
+<p align="center"><strong>Looking for research engineering and ML roles.</strong><br>
 Based in Edinburgh for the MSc. Open to London, the US and elsewhere.<br>
 If you're building AI systems where reliability matters, I'd like to hear about it.</p>
