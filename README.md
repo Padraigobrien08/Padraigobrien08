@@ -23,13 +23,13 @@ I also like keeping a human in the loop who can check the work. Most of what I'v
 
 Python is my native language. I've written a lot of TypeScript too, but most of that was AI-generated (responsibly). I find UI/UX really interesting; how a project looks changes how much of it people actually take in.
 
-## What I'm doing now
+### What I'm doing now
 
 The MSc has given me a new appreciation for how deep ML systems go, so I've been teaching myself to write PyTorch properly and learning C++.
 
 I'm also trying to keep shipping real code while I'm at university. Right now that's an [open PR to vLLM](https://github.com/vllm-project/vllm/pull/69054) that replaces an environment variable with a proper `--enable-tool-json-retry` CLI flag.
 
-## Try something
+### Try something
 
 - **[nanogpt-pob.dev](https://www.nanogpt-pob.dev/)**: drag a scrubber along a GPT-2 reproduction and watch it cross a target that was written down before the run
 - **[pob-rag-chat.xyz](https://pob-rag-chat.xyz/)**: ask a question, then follow the answer back through retrieval, cost and latency
